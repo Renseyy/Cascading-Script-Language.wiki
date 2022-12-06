@@ -22,3 +22,10 @@ $Text2: " Można używać instrukcji warunkowych:
 
 }
 ```
+
+# Łączenie tekstu
+Teksty można łączyć ze sobą operatorem ` + ` (niejednoznaczny) bądź ` . ` (jednoznaczny)
+Przykład:
+```
+"Ala ".'ma '+`kota` = 'Ala ma kota'
+```
