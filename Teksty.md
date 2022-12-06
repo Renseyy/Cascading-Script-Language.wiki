@@ -14,4 +14,11 @@ Przykład:
 $Text: `To jest mój
 wieloliniowy
 tekst zaawansowany ze zmienną {$zmienna} w środku`
+
+$Text2: " Można używać instrukcji warunkowych:
+{ @if($można){
+   return "Można"
+  }
+
+}
 ```
