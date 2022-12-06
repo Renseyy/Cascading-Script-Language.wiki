@@ -20,17 +20,17 @@ _! Podane nazwy funkcji mogą się zmienić_
 
 # Operacje Arytmetyczne 
 ### Operacje oznaczone {P} są rozwiązywane na etapie parsowania a nie lekserowania
-` + `  Dodawanie                       Addition        (a + b) JS,PHP
-` - `  Odejmowanie                     Subtraction     (a - b) JS,PHP
-` / `  Dzielenie                       Division        (a / b) JS,PHP
-` * | x | x | · | ⋅ `  Mnożenie         Multiplication  (a * b) JS,PHP             
-` % `  Reszta z dzielenia całkowitego  Modulus         (a % b) JS,PHP
-` ++ ` Zwiększenie o jeden (Pre)       Increment       (++a )  PHP     {P}
-` -- ` Zmniejszenie o jeden (Pre)      Decrement       (--a )  PHP     {P}
-` ++ ` Zwiększenie o jeden             Increment       (a++ )  JS,PHP  {P}
-` -- ` Zmniejszenie o jeden            Decrement       (a-- )  JS,PHP  {P}
-` ** ` Podniesienie do potęgi          Exponentiation  (a**2 ) JS
-` // ` Pierwiastek                     RootExtraction  (a//2 ) ------
+* ` + `  Dodawanie                       Addition        (a + b) JS,PHP
+* ` - `  Odejmowanie                     Subtraction     (a - b) JS,PHP
+* ` / | ÷ `  Dzielenie                       Division        (a / b) JS,PHP
+* ` * | x | x | · | ⋅ `  Mnożenie         Multiplication  (a * b) JS,PHP             
+* ` % `  Reszta z dzielenia całkowitego  Modulus         (a % b) JS,PHP
+* ` ++ ` Zwiększenie o jeden (Pre)       Increment       (++a )  PHP     {P}
+* ` -- ` Zmniejszenie o jeden (Pre)      Decrement       (--a )  PHP     {P}
+* ` ++ ` Zwiększenie o jeden             Increment       (a++ )  JS,PHP  {P}
+* ` -- ` Zmniejszenie o jeden            Decrement       (a-- )  JS,PHP  {P}
+* ` ** ` Podniesienie do potęgi          Exponentiation  (a**2 ) JS
+* ` // ` Pierwiastek                     RootExtraction  (a//2 ) ------
 
 ***
 
@@ -60,14 +60,14 @@ _Operatory  ` AND | OR | XOR | EOR | ~ | NOT` Są używane także przy operacjac
 * ` -> | ⇒ | → | TO `                 Logiczna implikacja                    Implication
 * ` > `                               Większy niż                            Greater
 * ` < `                               Mniejszy niż                           Less
-* ` >= | => `                         Większy, bądz równy                    GreaterOrEqual
-* ` <= | =< `                         Mniejszy, bądz równy                   LessOrEqual
+* ` >= | => | ≥ | ⩾ `                         Większy, bądz równy                    GreaterOrEqual
+* ` <= | =< | ≤ | ⩽ `                         Mniejszy, bądz równy                   LessOrEqual
 
 ***
 
 # Operatory Bitowe
-* ` & | AND ` `[ ByteAnd | And ]`        Bitowe i  (a & b | a AND b )                                     
-* ` | | OR ` [ ByteOr \| Or ]        Bitowe lub (a | b | a OR b )                            
+* ` & | AND ` **[ ByteAnd \| And ]**        Bitowe i  (a & b | a AND b )                                     
+* ` | | OR ` **[ ByteOr \| Or ]**       Bitowe lub (a | b | a OR b )                            
 * ` XOR | EOR | ^ `  Bitowe XOR                                              Xor
 * ` << `             Przesunięcie w lewo                                     LeftShift
 * ` >> `             Przesunięcie w prawo                                    RightShift
