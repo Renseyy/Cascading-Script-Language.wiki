@@ -1,0 +1,17 @@
+# Teksty proste
+Oznaczamy poprzez ` ' ` mogą one mieć wiele lini, możemy w nich umieszczać wszystkie znaki, natomiast znaki specjalne (` ' ` ` \ `) trzeba poprzedzić ` \ ` 
+Przykład: 
+``` CSL
+$Text: 'To jest mój
+wieloliniowy
+tekst prosty'
+```
+
+# Teksty zaawansowane
+Oznaczamy poprzez ` " ` lub ' \` ' mogą one mieć wiele lini, możemy w nich umieszczać wszystkie znaki. Można w nich zamieszczać fragmenty, które zostaną przetworzone, i zwrócona przez nich wartość zostanie przypisana w danym miejscu
+Przykład: 
+``` CSL
+$Text: `To jest mój
+wieloliniowy
+tekst zaawansowany ze zmienną {$zmienna} w środku`
+```
