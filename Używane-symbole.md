@@ -17,10 +17,10 @@
 * [ P ] Jeżeli znajduje się w ramach kontenera typu `<spacedArray>` to nic nie robi (zachowanie kompatybilności z css'em)
 * [ P ] Wywołuje funkcje `_divide()`
 
-* ` x | x | · | ⋅ ` - MathMultiplicationSign
+# ` x | x | · | ⋅ ` - MathMultiplicationSign
 * [ L ] Wywołuje funkcje `_multiply()`
 
-* ` * ` - MultiplicationSign
+# ` * ` - MultiplicationSign
 * [ L ] `**` pozwala nam wykonac działanie dzielenia zapisywane jako `Exponentiation` wywołuje funkcje `_raiseToPower()`
 * [ P ] `*` Zwraca tablicę wszystich elementów typu node !PRZESTARZAŁE
 * [ P ] Wywołuje funkcje `_multiply()`
