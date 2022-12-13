@@ -22,5 +22,8 @@
 
 # ` * ` - Multiplication
 * [ L ] `**` pozwala nam wykonac działanie dzielenia zapisywane jako `Exponentiation` wywołuje funkcje `_raiseToPower()`
-* [ P ] `*` Zwraca tablicę wszystich elementów typu node !PRZESTARZAŁE
+* [ P ] Wywołuje funkcje `_multiply()`
+
+# ` # ` - Hash sign
+* [ L ] `**` pozwala nam wykonac działanie dzielenia zapisywane jako `Exponentiation` wywołuje funkcje `_raiseToPower()`
 * [ P ] Wywołuje funkcje `_multiply()`
