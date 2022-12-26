@@ -40,16 +40,7 @@ body{
 [width = 10px] //Prawdziwe wszystko co ma width = 10px
 [%:2n+1;]
 ```
-## Kontekst Atrybutu[context: attribute]
-**Kontekst Atrybutu** Pozwala dodawać do wszystkich objektów dodatke dane. Rozpoczyna się znakami `#[` a kończy `]`
-- Przykład: 
-```
-#[Route(/path)] ustawia atrybu route na warotść /path
-#[Light{
- source: &lightSource 
- force: 10
-}] ustawia atrybut Light na taki contener
-```
+
 ## Kontekst Atrybutu[context: attribute]
 **Kontekst Atrybutu** Pozwala dodawać do wszystkich objektów dodatke dane. Rozpoczyna się znakami `#[` a kończy `]`
 - Przykład: 
